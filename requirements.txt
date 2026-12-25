@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+requests
+tqdm
+lightkurve
+boto3
+botocore
+tensorflow>=2.16
